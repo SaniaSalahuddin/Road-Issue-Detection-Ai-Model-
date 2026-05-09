@@ -1,0 +1,15 @@
+{
+    "model_name": "Road Issue Detection Model",
+    "input_size": 224,
+    "classes": [
+        "Damaged Road Issues",
+        "Mixed Issues",
+        "Broken Road Sign Issues",
+        "Pothole Issues",
+        "Illegal Parking Issues"
+    ],
+    "num_classes": 5,
+    "framework": "tensorflow.keras",
+    "normalization": "1/255",
+    "description": "CNN model for classifying road issues from images"
+}
